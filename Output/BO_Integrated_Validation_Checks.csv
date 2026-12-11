@@ -1,0 +1,8 @@
+Check,Passed
+Correct_Experiment_Count,True
+Matched_Unique_Evaluation_Budget,True
+Identical_Initial_Best_Per_Seed,True
+Known_Optimal_Value_Respected,True
+Historical_Best_Never_Decreases,True
+No_Duplicate_Unique_Observations,True
+Valid_Paired_Comparison,True

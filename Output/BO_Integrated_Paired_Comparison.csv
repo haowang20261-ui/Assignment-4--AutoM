@@ -1,0 +1,3 @@
+Comparison,Wins,Ties,Losses,Mean_Difference
+BO vs GA,9,1,0,0.07608723958333333
+BO vs Random Search,9,1,0,0.12130859374999999

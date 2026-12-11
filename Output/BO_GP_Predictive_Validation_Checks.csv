@@ -1,0 +1,8 @@
+Check,Passed
+All_18_Observations_Held_Out,True
+Finite_LOO_Predictions,True
+Nonnegative_Predictive_Uncertainty,True
+Correct_Sequential_Prediction_Count,True
+Valid_LOO_Coverage,True
+Valid_Sequential_Coverage,True
+Valid_Prediction_Errors,True

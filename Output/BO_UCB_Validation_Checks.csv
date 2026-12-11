@@ -1,0 +1,12 @@
+Check,Passed
+Same_Posterior_For_All_Kappa,True
+Pure_Exploitation_Selects_Maximum_Mean,True
+Selected_Uncertainty_Nondecreasing,True
+Selected_Mean_Nonincreasing,True
+Correct_UCB_Formula,True
+Correct_Experiment_Count,True
+Identical_Initial_Configurations,True
+Matched_Unique_Evaluation_Budget,True
+Known_Optimal_Value_Respected,True
+Best_Fitness_Not_Below_Initial,True
+Valid_Uncertainty,True

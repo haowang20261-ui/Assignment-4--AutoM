@@ -1,0 +1,11 @@
+Batch_Size,Activation,Source
+128,relu,Pilot
+512,sigmoid,Pilot
+1024,tanh,Pilot
+102,sigmoid,Random
+881,tanh,Random
+458,relu,Random
+675,sigmoid,Random
+105,tanh,Random
+795,sigmoid,Random
+452,sigmoid,Random

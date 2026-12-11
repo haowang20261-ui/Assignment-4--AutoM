@@ -1,0 +1,9 @@
+Check,Passed
+Initial_Observation_Count,True
+Finite_GP_Predictions,True
+Nonnegative_GP_Uncertainty,True
+Observed_Prediction_Error_Below_0.01,True
+Higher_Mean_Unobserved_Uncertainty,True
+Valid_Next_Candidate,True
+Observation_Accounting,True
+Best_Observed_Fitness_Consistency,True

@@ -1,0 +1,7 @@
+Check,Passed
+Correct_Number_of_Experiments,True
+Evaluation_Budget_Respected,True
+Known_Optimal_Value_Respected,True
+Historical_Best_Not_Below_Initial,True
+Final_Best_Not_Above_Historical,True
+Valid_Unique_Evaluation_Count,True

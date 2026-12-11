@@ -1,0 +1,9 @@
+Edge_Case,Passed,Details
+Minimum_Batch_Size,True,Valid evaluations: 2
+Maximum_Batch_Size,True,Valid evaluations: 2
+Duplicate_Candidate_Handling,True,"Fallbacks=1, unique configurations=18"
+Constant_Objective,True,15 unique observations with identical fitness.
+Near_Zero_Uncertainty,True,UCB reduces to mean-based selection.
+Non_Convergent_Training,True,11 models stopped at 90000 updates.
+Search_Space_Exhaustion,True,All 3027 configurations excluded.
+Invalid_Hyperparameters,True,Rejected: 4/4

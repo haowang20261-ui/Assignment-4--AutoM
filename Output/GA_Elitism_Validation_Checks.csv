@@ -1,0 +1,8 @@
+Check,Passed
+Correct_Experiment_Count,True
+Elite_Protected_In_Direct_Test,True
+Evaluation_Budget_Respected,True
+Elite_Best_Never_Decreases,True
+Historical_Best_Not_Lost,True
+Final_Best_Equals_Historical_Best,True
+Known_Optimal_Value_Respected,True

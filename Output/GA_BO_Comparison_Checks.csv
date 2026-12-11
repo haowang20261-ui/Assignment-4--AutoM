@@ -1,0 +1,8 @@
+Check,Passed
+Identical_Test_Labels,True
+Matched_Unique_Evaluation_Budget,True
+Paired_Prediction_Count,True
+GA_Error_Count_Consistent,True
+BO_Error_Count_Consistent,True
+Net_Improvement_Consistent,True
+Valid_Statistical_P_Value,True

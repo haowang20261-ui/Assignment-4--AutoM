@@ -1,0 +1,7 @@
+Test_Case,Parent_1,Parent_2,Child_1,Child_2,Novel_Children,Passed
+Different_Parents,"(64, 1, 0, 0)","(256, 0, 0, 1)","(64, 0, 0, 1)","(256, 1, 0, 0)",2,True
+Identical_Parents,"(128, 1, 0, 0)","(128, 1, 0, 0)","(128, 1, 0, 0)","(128, 1, 0, 0)",0,True
+Same_Activation,"(64, 0, 1, 0)","(512, 0, 1, 0)","(64, 0, 1, 0)","(512, 0, 1, 0)",0,True
+Same_Batch_Size,"(128, 1, 0, 0)","(128, 0, 0, 1)","(128, 0, 0, 1)","(128, 1, 0, 0)",0,True
+Boundary_Batch_Sizes,"(16, 1, 0, 0)","(1024, 0, 1, 0)","(16, 0, 1, 0)","(1024, 1, 0, 0)",2,True
+Non_Power_Of_Two_Batch_Sizes,"(173, 0, 0, 1)","(917, 1, 0, 0)","(173, 1, 0, 0)","(917, 0, 0, 1)",2,True

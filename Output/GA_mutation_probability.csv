@@ -1,0 +1,6 @@
+Expected_Mutation_Rate,Empirical_Mutation_Rate,Expected_Batch_Rate,Empirical_Batch_Rate,Expected_Activation_Rate,Empirical_Activation_Rate,No_Mutation_Count,Batch_Mutation_Count,Activation_Mutation_Count,Both_Genes_Changed,Passed
+0.0,0.0,0.0,0.0,0.0,0.0,10000,0,0,0,True
+0.1,0.09760000000000002,0.05,0.0465,0.05,0.0511,9024,465,511,0,True
+0.2,0.19430000000000003,0.1,0.0983,0.1,0.096,8057,983,960,0,True
+0.5,0.4919,0.25,0.2494,0.25,0.2425,5081,2494,2425,0,True
+1.0,1.0,0.5,0.5028,0.5,0.4972,0,5028,4972,0,True

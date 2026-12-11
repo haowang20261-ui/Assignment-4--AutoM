@@ -1,0 +1,10 @@
+Edge_Case,Expected,Observed,Passed
+All-zero fitness,"[0.25, 0.25, 0.25, 0.25]","[0.25, 0.25, 0.25, 0.25]",True
+Single positive fitness,"[0.0, 0.0, 1.0, 0.0]","[0.0, 0.0, 1.0, 0.0]",True
+Boundary mutation validity,6000,6000,True
+Forced mutation changes chromosome,6000,6000,True
+Boundary and categorical crossover,"{(1024, 'relu'), (16, 'tanh')}","{(1024, 'relu'), (16, 'tanh')}",True
+Duplicate chromosome handling,18 distinct training runs,18 actual training runs,True
+Equal-age tie breaking,[1],[1],True
+Oldest individual is also the best,Remove ID 1; maximum fitness decreases,Removed ID 1; 0.99 -> 0.85,True
+Finite training budget,At most 60000 updates per model,60000,True

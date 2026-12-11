@@ -1,0 +1,14 @@
+Test_Case,Passed
+Evaluation_Request_Count,True
+Generation_Count,True
+Population_Size_Preserved,True
+Correct_Fitness_Assignment,True
+No_Redundant_Function_Calls,True
+Cache_Accounting,True
+Final_Generation_Selection,True
+Historical_Best_Monotonic,True
+Correct_Age_Tracking,True
+Known_Upper_Bound_Respected,True
+Search_Reproducibility,True
+No_Mutation_Gene_Restriction,True
+Zero_Fitness_Integration,True

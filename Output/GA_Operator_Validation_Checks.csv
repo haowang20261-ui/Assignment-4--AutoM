@@ -1,0 +1,8 @@
+Check,Passed
+Roulette_Probability_Error_Below_1_Percent,True
+Selection_Pressure_Decreases,True
+All_Crossover_Offspring_Valid,True
+Correct_Gene_Inheritance,True
+Crossover_Novelty_Matches_Theory,True
+Mutation_Probability_Error_Below_2_Percent,True
+No_Double_Gene_Mutations,True

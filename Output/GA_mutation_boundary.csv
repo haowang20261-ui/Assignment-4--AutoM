@@ -1,0 +1,7 @@
+Original_Batch_Size,Original_Activation,Trials,Valid_Count,Changed_Count,Single_Gene_Count,Minimum_Generated_Batch,Maximum_Generated_Batch,Passed
+16,relu,1000,1000,1000,1000,16,1023,True
+16,sigmoid,1000,1000,1000,1000,16,1023,True
+16,tanh,1000,1000,1000,1000,16,1019,True
+1024,relu,1000,1000,1000,1000,16,1024,True
+1024,sigmoid,1000,1000,1000,1000,19,1024,True
+1024,tanh,1000,1000,1000,1000,16,1024,True

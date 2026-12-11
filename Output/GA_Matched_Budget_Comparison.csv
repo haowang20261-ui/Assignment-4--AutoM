@@ -1,0 +1,3 @@
+Method,Wins,Ties,Losses,Mean_Difference,Mean_Improvement_Over_Initial,Historical_Best_Lost_Count
+GA without Mutation,6,18,6,0.00782335069444443,0.02379123263888888,22
+Standard GA,9,11,10,0.017189670138888887,0.056918402777777787,18

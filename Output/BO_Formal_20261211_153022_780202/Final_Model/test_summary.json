@@ -1,0 +1,14 @@
+{
+    "Batch_Size": 16,
+    "Activation": "relu",
+    "Validation_F1": 0.959667512641816,
+    "Training_F1": 0.9788608648357657,
+    "Test_Samples": 1049,
+    "Test_Macro_F1": 0.9599888939683356,
+    "Test_Accuracy": 0.9599618684461392,
+    "Test_Loss": 0.17211867349969848,
+    "Training_Test_F1_Gap": 0.018871970867430088,
+    "Correct_Predictions": 1007,
+    "Incorrect_Predictions": 42,
+    "Test_Runtime": 0.006221900001037284
+}

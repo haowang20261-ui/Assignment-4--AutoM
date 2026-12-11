@@ -1,0 +1,16 @@
+Check,Passed
+Correct_Evaluation_Budget,True
+Correct_Initial_Observation_Count,True
+Correct_BO_Iteration_Count,True
+All_Configurations_Unique,True
+Valid_Batch_Sizes,True
+Valid_Activations,True
+Valid_Fitness_Values,True
+Objective_Equals_Final_Validation_F1,True
+Training_Budget_Respected,True
+Historical_Best_Never_Decreases,True
+Selected_Best_Matches_Observed_Maximum,True
+Registered_Observations_Consistent,True
+Correct_Pilot_Reuse_Count,True
+Valid_GP_Uncertainty,True
+Correct_UCB_Computation,True

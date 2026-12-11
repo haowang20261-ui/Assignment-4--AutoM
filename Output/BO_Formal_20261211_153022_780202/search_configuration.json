@@ -1,0 +1,36 @@
+{
+    "BO_Seed": 42,
+    "Training_Seed": 42,
+    "Initial_Observations": 10,
+    "BO_Iterations": 8,
+    "Total_Unique_Budget": 18,
+    "Batch_Size_Min": 16,
+    "Batch_Size_Max": 1024,
+    "Activations": [
+        "relu",
+        "sigmoid",
+        "tanh"
+    ],
+    "Acquisition_Function": "UCB",
+    "Kappa": 2.576,
+    "Kernel": "Matern",
+    "Matern_Nu": 2.5,
+    "GP_Alpha": 1e-06,
+    "GP_Restarts": 2,
+    "Initial_Length_Scales": [
+        250.0,
+        1.0,
+        1.0,
+        1.0
+    ],
+    "Learning_Rate": 0.01,
+    "Min_Updates": 20000,
+    "Max_Updates": 90000,
+    "Evaluation_Interval": 1000,
+    "Convergence_Window": 5,
+    "F1_Tolerance": 0.002,
+    "F1_Std_Tolerance": 0.004,
+    "Loss_Tolerance": 0.02,
+    "Stable_Checks": 3,
+    "Objective": "Final validation macro-F1"
+}

@@ -1,0 +1,2 @@
+Batch_Size,Activation,Seed,Learning_Rate,Fitness,Final_Val_F1,Best_Val_F1,Best_Update,Final_Val_Loss,Final_Train_F1,Total_Updates,Epochs_Started,Stop_Reason,Converged,Total_Time,Trial,Phase,Source,Reused_Pilot,GP_Mean,GP_Std,UCB,Suggestion_Time,Duplicate_Fallback,Best_So_Far
+16,relu,42,0.01,0.959667512641816,0.959667512641816,0.962860189885147,84000,0.14337105310263754,0.9806337514983735,90000,190,max_updates,False,109.90769759999966,11,BO,BO Acquisition,False,0.9531953192350088,0.0038680147843921466,0.9631593253196029,0.08911189999889757,False,0.959667512641816

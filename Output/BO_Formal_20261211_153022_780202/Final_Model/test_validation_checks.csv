@@ -1,0 +1,12 @@
+Check,Passed
+Checkpoint_Exists,True
+Reloaded_Weights_Match,True
+Correct_Test_Sample_Count,True
+Prediction_Count_Consistent,True
+Valid_Predicted_Classes,True
+Valid_Test_F1,True
+Valid_Test_Accuracy,True
+Finite_Test_Loss,True
+Confusion_Matrix_Total_Consistent,True
+Accuracy_Consistent_With_Confusion_Matrix,True
+Macro_F1_Consistent_With_Class_Report,True

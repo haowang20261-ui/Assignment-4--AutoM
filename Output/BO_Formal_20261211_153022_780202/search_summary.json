@@ -1,0 +1,17 @@
+{
+    "Best_Trial": 11,
+    "Best_Batch_Size": 16,
+    "Best_Activation": "relu",
+    "Best_Fitness": 0.959667512641816,
+    "Selected_Training_Updates": 90000,
+    "Selected_Model_Converged": false,
+    "Unique_Evaluations": 18,
+    "Reused_Pilot_Models": 3,
+    "New_Training_Runs": 15,
+    "Converged_Models": 7,
+    "Total_SGD_Updates": 1459000,
+    "Total_Training_Time": 1914.2142385999996,
+    "New_Training_Time": 1607.7770530999987,
+    "Suggestion_Time": 1.0168323999969289,
+    "Formal_Search_Wall_Time": 1612.8461004
+}

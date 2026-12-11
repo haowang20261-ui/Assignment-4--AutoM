@@ -1,0 +1,14 @@
+{
+    "Batch_Size": 16,
+    "Activation": "relu",
+    "Learning_Rate": 0.01,
+    "Seed": 42,
+    "Training_Samples": 9517,
+    "Epochs": 152,
+    "Updates_Per_Epoch": 595,
+    "Total_Updates": 90000,
+    "Initial_Train_F1": 0.018336429105412784,
+    "Final_Train_F1": 0.9788608648357657,
+    "Final_Train_Loss": 0.08194486316016733,
+    "Total_Time": 111.31860600000073
+}

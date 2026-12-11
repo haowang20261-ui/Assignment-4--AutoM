@@ -1,0 +1,14 @@
+{
+    "Batch_Size": 828,
+    "Activation": "tanh",
+    "Learning_Rate": 0.01,
+    "Seed": 42,
+    "Training_Samples": 9517,
+    "Epochs": 5000,
+    "Updates_Per_Epoch": 12,
+    "Total_Updates": 60000,
+    "Initial_Train_F1": 0.01822871883061049,
+    "Final_Train_F1": 0.9698416025844644,
+    "Final_Train_Loss": 0.1255324430747281,
+    "Total_Time": 83.00192849999985
+}

@@ -1,0 +1,12 @@
+{
+    "Batch_Size": 828,
+    "Activation": "tanh",
+    "Validation_Fitness": 0.9444469846976375,
+    "Final_Training_F1": 0.9698416025844644,
+    "Training_Test_F1_Gap": 0.02281078184747365,
+    "Test_Samples": 1049,
+    "Test_Loss": 0.20428993505513646,
+    "Test_Macro_F1": 0.9470308207369907,
+    "Test_Accuracy": 0.9466158245948523,
+    "Evaluation_Time": 0.005675399999745423
+}

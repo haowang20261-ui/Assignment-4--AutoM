@@ -1,0 +1,2 @@
+ID,Chromosome,Batch_Size,Activation,Age,Fitness,Birth_Generation,Parent_1,Parent_2,Mutation_Type,Best_Update,Total_Updates,Stop_Reason
+36,"(828, 0, 0, 1)",828,tanh,2,0.9444469846976375,13,27,25,none,60000,60000,max_updates

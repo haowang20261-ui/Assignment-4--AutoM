@@ -1,0 +1,17 @@
+{
+    "Population_Size": 10,
+    "Evolution_Iterations": 15,
+    "Offspring_Count": 2,
+    "Mutation_Rate": 0.2,
+    "Crossover_Rate": 1.0,
+    "GA_Seed": 42,
+    "Training_Seed": 42,
+    "Learning_Rate": 0.01,
+    "Minimum_Updates": 20000,
+    "Maximum_Updates": 60000,
+    "Evaluation_Interval": 1000,
+    "Patience_Checks": 8,
+    "Minimum_F1_Improvement": 0.002,
+    "Minimum_Loss_Improvement": 0.01,
+    "Maximum_Evaluation_Requests": 40
+}

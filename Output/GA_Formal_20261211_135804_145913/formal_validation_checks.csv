@@ -1,0 +1,15 @@
+Test_Case,Passed
+Generation_Count,True
+Evaluation_Request_Count,True
+Final_Population_Size,True
+Population_Size_Preserved,True
+Fitness_Range,True
+Training_Budget_Respected,True
+Correct_Cache_Accounting,True
+Actual_Training_Count,True
+No_Redundant_Training,True
+Best_Final_Generation_Selected,True
+Best_Trial_Consistency,True
+Best_Update_Within_Budget,True
+Stopping_Reason_Accounting,True
+Historical_Best_Monotonic,True
